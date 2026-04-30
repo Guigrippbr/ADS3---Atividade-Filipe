@@ -1,4 +1,4 @@
-function sum(a, b) {
+function soma(a, b) {
   if (typeof a !== 'number' || typeof b !== 'number') {
     throw new Error('Os parâmetros precisam ser números');
   }
@@ -6,4 +6,4 @@ function sum(a, b) {
   return a + b;
 }
 
-module.exports = sum;
+module.exports = soma;
